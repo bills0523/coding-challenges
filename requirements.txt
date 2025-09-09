@@ -1,0 +1,11 @@
+# Rock Paper Scissors Game Dependencies
+# This project uses only Python standard library modules
+# No external dependencies required
+
+# Python version requirement
+# python>=3.6
+
+# Optional: For development and testing
+# pytest>=6.0.0
+# black>=21.0.0
+# flake8>=3.8.0
