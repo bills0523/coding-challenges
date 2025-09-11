@@ -1,30 +1,25 @@
-# Rock Paper Scissors Game 🪨📄✂️
+# Rock Paper Scissors Game
 
-A simple yet engaging command-line implementation of the classic Rock Paper Scissors game in Python. Play against the computer with a built-in scoreboard and multiple rounds support.
+A simple command-line implementation of the classic Rock Paper Scissors game in Python. Play against the computer with score tracking and multiple rounds support.
 
 ## Features
 
-- 🎮 **Interactive Gameplay**: Play multiple rounds against the computer
-- 📊 **Score Tracking**: Built-in scoreboard to track wins, losses, and ties
-- 🎯 **Input Validation**: Robust input handling with clear error messages
-- 🎨 **User-Friendly Interface**: Clean, formatted output with emojis and visual separators
-- 🔄 **Play Again Option**: Continue playing as many rounds as you want
-- 🏆 **Final Results**: Overall winner determination at the end
+- Interactive gameplay with multiple rounds
+- Score tracking for wins, losses, and ties
+- Input validation with clear error messages
+- User-friendly interface with formatted output
+- Play again option for continuous gameplay
+- Final results with overall winner determination
 
 ## Installation
 
-1. **Clone the repository**:
+1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/rock-paper-scissors.git
-   cd rock-paper-scissors
+   git clone https://github.com/bills0523/coding-challenges.git
+   cd coding-challenges
    ```
 
-2. **Install dependencies** (if any):
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-3. **Run the game**:
+2. Run the game:
    ```bash
    python rock_paper_scissors.py
    ```
@@ -32,23 +27,22 @@ A simple yet engaging command-line implementation of the classic Rock Paper Scis
 ## Requirements
 
 - Python 3.6 or higher
-- No external dependencies required (uses only Python standard library)
+- No external dependencies required
 
 ## How to Play
 
 1. Run the script using `python rock_paper_scissors.py`
 2. Choose your move by typing: `rock`, `paper`, or `scissors`
 3. The computer will randomly select its move
-4. See who wins the round!
-5. View the updated scoreboard
-6. Choose to play again or exit
+4. See who wins the round and view the scoreboard
+5. Choose to play again or exit
 
 ## Game Rules
 
-- **Rock** beats **Scissors** ✂️
-- **Paper** beats **Rock** 🪨  
-- **Scissors** beats **Paper** 📄
-- Same choice results in a **Tie** 🤝
+- Rock beats Scissors
+- Paper beats Rock
+- Scissors beats Paper
+- Same choice results in a Tie
 
 ## Example Output
 
@@ -74,52 +68,14 @@ Total rounds: 1
 Do you want to play again? (y/n): y
 ```
 
-## Project Structure
-
-```
-rock-paper-scissors/
-├── rock_paper_scissors.py    # Main game file
-├── requirements.txt          # Python dependencies
-├── README.md                # Project documentation
-├── CONTRIBUTING.md          # Contribution guidelines
-├── LICENSE                  # MIT License
-└── .gitignore              # Git ignore file
-```
-
-## Code Structure
-
-The project is organized into well-documented functions:
-
-- `get_user_choice()`: Handles user input validation
-- `get_computer_choice()`: Generates random computer choice
-- `determine_winner()`: Implements game logic
-- `display_result()`: Shows round results
-- `play_round()`: Manages a single game round
-- `display_scoreboard()`: Shows current scores
-- `ask_play_again()`: Handles continuation logic
-- `main()`: Orchestrates the entire game flow
-
 ## Contributing
 
-Contributions are welcome! Please read our [Contributing Guidelines](CONTRIBUTING.md) for details on our code of conduct and the process for submitting pull requests.
+Contributions are welcome! Please read our [Contributing Guidelines](CONTRIBUTING.md) for details.
 
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## Future Enhancements
-
-- [ ] Add GUI version using tkinter
-- [ ] Implement different difficulty levels
-- [ ] Add tournament mode
-- [ ] Save high scores to file
-- [ ] Add sound effects
-- [ ] Create web version
-
 ## Author
 
-Created with ❤️ by [Your Name]
-
----
-
-**Enjoy playing Rock Paper Scissors!** 🎉
+Created by Bill Shang

@@ -5,7 +5,7 @@ Rock Paper Scissors Game
 A simple command-line game where the user plays against the computer.
 Features multiple rounds, score tracking, and a user-friendly interface.
 
-Author: [Your Name]
+Author: [Bill Shang]
 Version: 1.0.0
 License: MIT
 """
